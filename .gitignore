@@ -1,0 +1,17 @@
+/work/
+/bin/
+/obj/
+.vs/
+*.user
+*.suo
+*.ini
+*.exe
+*.pdb
+*.zip
+*.cur
+*.ani
+*.log
+.env
+.env.*
+Thumbs.db
+.DS_Store
